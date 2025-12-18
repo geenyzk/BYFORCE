@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cart - BYFORCE | Premium Retro Sneakers</title>
+  
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            byforce: {
+              'teal': '#5DCCCD',
+              'teal-dark': '#2D8A8B',
+              'teal-light': '#A8E6E6',
+              'cream': '#F5F5DC',
+              'dark': '#1A2D2D',
+              'slate': '#3D4E50',
+              'orange': '#FF9D5C',
+              'pink': '#E89FBD',
+            }
+          },
+          fontFamily: {
+            'retro': ['"Press Start 2P"', '"Courier New"', 'monospace'],
+          },
+          borderRadius: {
+            'retro': '1.5rem',
+          },
+          boxShadow: {
+            'retro': '0 8px 0 rgba(45, 138, 139, 0.3)',
+          }
+        },
+      }
+    }
+  </script>
+  
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body class="bg-byforce-teal text-byforce-dark antialiased">
+  
+  <!-- Header & Navigation -->
+  <header class="bg-gradient-to-b from-byforce-teal to-byforce-teal sticky top-0 z-40 shadow-lg">
+    <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex justify-between items-center h-20">
+        
+        <a href="../index.html" class="flex-shrink-0">
+          <h1 class="text-byforce-dark font-retro text-lg sm:text-xl md:text-2xl tracking-widest">
+            BYFORCE
+          </h1>
+        </a>
+        
+        <div class="hidden md:flex gap-2">
+          <a href="../index.html" class="px-4 py-2 bg-byforce-dark text-white rounded-retro font-semibold hover:bg-byforce-slate transition-colors shadow-md hover:shadow-retro">
+            HOME
+          </a>
+          <a href="shop.html" class="px-4 py-2 bg-byforce-dark text-white rounded-retro font-semibold hover:bg-byforce-slate transition-colors shadow-md hover:shadow-retro">
+            SHOP
+          </a>
+          <a href="games.html" class="px-4 py-2 bg-byforce-dark text-white rounded-retro font-semibold hover:bg-byforce-slate transition-colors shadow-md hover:shadow-retro">
+            GAMES
+          </a>
+          <a href="about.html" class="px-4 py-2 bg-byforce-dark text-white rounded-retro font-semibold hover:bg-byforce-slate transition-colors shadow-md hover:shadow-retro">
+            ABOUT
+          </a>
+        </div>
+
+        <div class="flex items-center gap-4">
+          <a href="cart.html" class="relative group">
+            <svg class="w-6 h-6 sm:w-7 sm:h-7 text-byforce-dark hover:text-byforce-dark transition-colors" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z" />
+            </svg>
+            <span id="cart-badge" class="absolute -top-2 -right-2 bg-byforce-orange text-white text-xs font-bold rounded-full w-5 h-5 flex items-center justify-center hidden">0</span>
+          </a>
+
+          <button class="group relative">
+            <svg class="w-6 h-6 sm:w-7 sm:h-7 text-byforce-dark hover:text-byforce-dark transition-colors" fill="currentColor" viewBox="0 0 24 24">
+              <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2" fill="none"/>
+              <text x="12" y="16" font-size="14" text-anchor="middle" fill="currentColor" font-weight="bold">?</text>
+            </svg>
+            <div class="absolute right-0 mt-2 w-48 bg-byforce-dark text-white rounded-retro p-4 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all shadow-lg">
+              <p class="text-sm font-semibold">Audio Help</p>
+              <p class="text-xs mt-2">Email: info@byforce.uk</p>
+              <p class="text-xs">Phone: +44 7500 324 868</p>
+            </div>
+          </button>
+
+          <button id="menu-toggle" class="md:hidden p-2 rounded-lg bg-byforce-dark text-white hover:bg-byforce-slate transition-colors" aria-label="Toggle menu" aria-expanded="false">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <div id="mobile-menu" class="hidden md:hidden pb-4">
+        <a href="../index.html" class="block px-4 py-2 bg-byforce-dark text-white rounded-retro font-semibold mb-2 hover:bg-byforce-slate transition-colors">
+          HOME
+        </a>
+        <a href="shop.html" class="block px-4 py-2 bg-byforce-dark text-white rounded-retro font-semibold mb-2 hover:bg-byforce-slate transition-colors">
+          SHOP
+        </a>
+        <a href="games.html" class="block px-4 py-2 bg-byforce-dark text-white rounded-retro font-semibold mb-2 hover:bg-byforce-slate transition-colors">
+          GAMES
+        </a>
+        <a href="about.html" class="block px-4 py-2 bg-byforce-dark text-white rounded-retro font-semibold hover:bg-byforce-slate transition-colors">
+          ABOUT
+        </a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="min-h-screen">
+    <!-- Page Header -->
+    <section class="py-8 sm:py-12 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+      <h1 class="text-byforce-dark font-retro text-2xl sm:text-3xl md:text-4xl mb-4 tracking-widest">
+        SHOPPING CART
+      </h1>
+    </section>
+
+    <!-- Cart Content -->
+    <section class="py-8 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+      <div class="grid lg:grid-cols-3 gap-8">
+        <!-- Cart Items -->
+        <div class="lg:col-span-2">
+          <div id="cart-items" class="space-y-4">
+            <!-- Items will be populated by JavaScript -->
+          </div>
+
+          <!-- Empty Cart State -->
+          <div id="empty-cart" class="hidden text-center py-12">
+            <svg class="w-20 h-20 text-byforce-teal-light mx-auto mb-4" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M7 18c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zM1 2v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.14 0-.25-.11-.25-.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.58-6.49c.08-.14.12-.31.12-.48 0-.55-.45-1-1-1H5.21l-.94-2H1zm16 16c-1.1 0-1.99.9-1.99 2s.89 2 1.99 2 2-.9 2-2-.9-2-2-2z"/>
+            </svg>
+            <h2 class="text-byforce-dark font-bold text-xl mb-2">Your cart is empty</h2>
+            <p class="text-byforce-slate mb-6">Start shopping to add items to your cart</p>
+            <a href="shop.html" class="inline-block px-8 py-3 bg-byforce-dark text-white font-bold rounded-retro hover:bg-byforce-slate transition-all shadow-retro">
+              CONTINUE SHOPPING
+            </a>
+          </div>
+        </div>
+
+        <!-- Cart Summary -->
+        <div class="lg:col-span-1">
+          <div class="bg-white rounded-retro p-6 sm:p-8 shadow-lg border-2 border-byforce-cream sticky top-24">
+            <h2 class="text-byforce-teal-dark font-retro text-lg tracking-widest mb-6">ORDER SUMMARY</h2>
+            
+            <div class="space-y-4 mb-6 pb-6 border-b-2 border-byforce-teal-light">
+              <div class="flex justify-between text-byforce-dark">
+                <span>Subtotal</span>
+                <span id="subtotal">£0.00</span>
+              </div>
+              <div class="flex justify-between text-byforce-dark">
+                <span>Shipping</span>
+                <span class="text-byforce-orange font-bold">FREE</span>
+              </div>
+              <div class="flex justify-between text-byforce-dark">
+                <span>Tax</span>
+                <span id="tax">£0.00</span>
+              </div>
+            </div>
+
+            <div class="mb-6 pb-6 border-b-2 border-byforce-teal-light">
+              <div class="flex justify-between items-center">
+                <span class="font-bold text-byforce-dark">Total</span>
+                <span id="cart-total" class="text-2xl font-bold text-byforce-orange">£0.00</span>
+              </div>
+            </div>
+
+            <button class="w-full px-4 py-4 bg-byforce-dark text-white font-bold rounded-retro hover:bg-byforce-slate transition-all shadow-retro mb-4">
+              CHECKOUT
+            </button>
+
+            <button class="w-full px-4 py-3 bg-byforce-teal-light text-byforce-dark font-bold rounded-retro hover:bg-byforce-teal transition-colors">
+              CONTINUE SHOPPING
+            </button>
+
+            <!-- Trust badges -->
+            <div class="mt-8 pt-6 border-t border-byforce-teal-light space-y-2 text-sm text-byforce-slate">
+              <p class="flex items-center gap-2">
+                <svg class="w-5 h-5 text-byforce-teal" fill="currentColor" viewBox="0 0 20 20">
+                  <path fill-rule="evenodd" d="M6.267 3.455a3.066 3.066 0 001.745-.723 3.066 3.066 0 013.976 0 3.066 3.066 0 001.745.723 3.066 3.066 0 012.812 3.062v6.218c0 1.3-.756 2.423-1.848 2.948l-6.368 3.27a3.066 3.066 0 01-2.745 0l-6.368-3.27C.756 15.7 0 14.577 0 13.277V7.059a3.066 3.066 0 012.812-3.062 3.066 3.066 0 001.745-.723 3.066 3.066 0 013.976 0zm7.44 5.252a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd" />
+                </svg>
+                Authentic sneakers
+              </p>
+              <p class="flex items-center gap-2">
+                <svg class="w-5 h-5 text-byforce-teal" fill="currentColor" viewBox="0 0 20 20">
+                  <path fill-rule="evenodd" d="M6.267 3.455a3.066 3.066 0 001.745-.723 3.066 3.066 0 013.976 0 3.066 3.066 0 001.745.723 3.066 3.066 0 012.812 3.062v6.218c0 1.3-.756 2.423-1.848 2.948l-6.368 3.27a3.066 3.066 0 01-2.745 0l-6.368-3.27C.756 15.7 0 14.577 0 13.277V7.059a3.066 3.066 0 012.812-3.062 3.066 3.066 0 001.745-.723 3.066 3.066 0 013.976 0zm7.44 5.252a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd" />
+                </svg>
+                Free UK delivery
+              </p>
+              <p class="flex items-center gap-2">
+                <svg class="w-5 h-5 text-byforce-teal" fill="currentColor" viewBox="0 0 20 20">
+                  <path fill-rule="evenodd" d="M6.267 3.455a3.066 3.066 0 001.745-.723 3.066 3.066 0 013.976 0 3.066 3.066 0 001.745.723 3.066 3.066 0 012.812 3.062v6.218c0 1.3-.756 2.423-1.848 2.948l-6.368 3.27a3.066 3.066 0 01-2.745 0l-6.368-3.27C.756 15.7 0 14.577 0 13.277V7.059a3.066 3.066 0 012.812-3.062 3.066 3.066 0 001.745-.723 3.066 3.066 0 013.976 0zm7.44 5.252a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd" />
+                </svg>
+                Secure checkout
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-gradient-to-t from-byforce-teal-dark to-byforce-teal mt-16">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+      <div class="grid md:grid-cols-3 gap-8 mb-8">
+        <div>
+          <h3 class="font-retro text-white text-base tracking-wider mb-4">BYFORCE</h3>
+          <p class="text-byforce-cream text-sm">Premium retro sneakers with gaming vibes.</p>
+        </div>
+        <div>
+          <h4 class="font-semibold text-white mb-4">Quick Links</h4>
+          <ul class="space-y-2 text-sm">
+            <li><a href="shop.html" class="text-byforce-cream hover:text-white transition-colors">Shop All</a></li>
+            <li><a href="about.html" class="text-byforce-cream hover:text-white transition-colors">About Us</a></li>
+            <li><a href="#" class="text-byforce-cream hover:text-white transition-colors">Privacy Policy</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="font-semibold text-white mb-4">Contact</h4>
+          <p class="text-byforce-cream text-sm">Email: info@byforce.uk</p>
+          <p class="text-byforce-cream text-sm">Phone: +44 7500 324 868</p>
+        </div>
+      </div>
+      <div class="border-t border-byforce-teal-dark pt-8 text-center">
+        <p class="text-byforce-cream text-sm">&copy; 2025 BYFORCE UK. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Enhanced Cart Display Script -->
+  <script>
+    function renderCart() {
+      const cartItemsContainer = document.getElementById('cart-items');
+      const emptyCart = document.getElementById('empty-cart');
+      const cart = window.cart.cart;
+
+      if (cart.length === 0) {
+        cartItemsContainer.innerHTML = '';
+        emptyCart.classList.remove('hidden');
+        return;
+      }
+
+      emptyCart.classList.add('hidden');
+      cartItemsContainer.innerHTML = cart.map(item => `
+        <div class="bg-white rounded-retro p-4 sm:p-6 shadow-lg border-2 border-byforce-cream flex flex-col sm:flex-row gap-4 justify-between items-start sm:items-center">
+          <div class="flex-1">
+            <h3 class="text-byforce-teal-dark font-bold text-base sm:text-lg mb-2">${item.name}</h3>
+            <p class="text-byforce-dark text-sm mb-4">Price: £${item.price.toFixed(2)}</p>
+            <div class="flex items-center gap-3">
+              <button onclick="window.cart.updateQuantity('${item.id}', ${item.quantity - 1})" class="px-3 py-1 bg-byforce-teal-light rounded hover:bg-byforce-teal transition-colors">−</button>
+              <input type="number" value="${item.quantity}" min="1" onchange="window.cart.updateQuantity('${item.id}', this.value)" class="w-12 text-center border-2 border-byforce-teal-light rounded px-2 py-1">
+              <button onclick="window.cart.updateQuantity('${item.id}', ${item.quantity + 1})" class="px-3 py-1 bg-byforce-teal-light rounded hover:bg-byforce-teal transition-colors">+</button>
+            </div>
+          </div>
+          <div class="text-right w-full sm:w-auto">
+            <p class="text-byforce-orange font-bold text-xl mb-4">£${(item.price * item.quantity).toFixed(2)}</p>
+            <button onclick="window.cart.removeItem('${item.id}')" class="px-4 py-2 bg-byforce-orange text-white font-bold rounded-retro hover:bg-yellow-600 transition-colors">
+              REMOVE
+            </button>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    // Listen for cart updates
+    window.addEventListener('cartUpdated', renderCart);
+    
+    // Initial render
+    document.addEventListener('DOMContentLoaded', renderCart);
+  </script>
+
+  <!-- JavaScript Files -->
+  <script src="../assets/js/menu.js"></script>
+  <script src="../assets/js/carousel.js"></script>
+  <script src="../assets/js/cart.js"></script>
+</body>
+</html>

@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shop - BYFORCE | Premium Retro Sneakers</title>
+  
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            byforce: {
+              'teal': '#5DCCCD',
+              'teal-dark': '#2D8A8B',
+              'teal-light': '#A8E6E6',
+              'cream': '#F5F5DC',
+              'dark': '#1A2D2D',
+              'slate': '#3D4E50',
+              'orange': '#FF9D5C',
+              'pink': '#E89FBD',
+            }
+          },
+          fontFamily: {
+            'retro': ['"Press Start 2P"', '"Courier New"', 'monospace'],
+          },
+          borderRadius: {
+            'retro': '1.5rem',
+          },
+          boxShadow: {
+            'retro': '0 8px 0 rgba(45, 138, 139, 0.3)',
+          }
+        },
+      }
+    }
+  </script>
+  
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body class="bg-byforce-teal text-byforce-dark antialiased">
+  
+  <!-- Header & Navigation -->
+  <header class="bg-gradient-to-b from-byforce-teal to-byforce-teal sticky top-0 z-40 shadow-lg">
+    <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex justify-between items-center h-20">
+        
+        <a href="../index.html" class="flex-shrink-0">
+          <h1 class="text-byforce-dark font-retro text-lg sm:text-xl md:text-2xl tracking-widest">
+            BYFORCE
+          </h1>
+        </a>
+        
+        <div class="hidden md:flex gap-2">
+          <a href="../index.html" class="px-4 py-2 bg-byforce-dark text-white rounded-retro font-semibold hover:bg-byforce-slate transition-colors shadow-md hover:shadow-retro">
+            HOME
+          </a>
+          <a href="shop.html" class="px-4 py-2 bg-byforce-dark text-white rounded-retro font-semibold hover:bg-byforce-slate transition-colors shadow-md hover:shadow-retro">
+            SHOP
+          </a>
+          <a href="games.html" class="px-4 py-2 bg-byforce-dark text-white rounded-retro font-semibold hover:bg-byforce-slate transition-colors shadow-md hover:shadow-retro">
+            GAMES
+          </a>
+          <a href="about.html" class="px-4 py-2 bg-byforce-dark text-white rounded-retro font-semibold hover:bg-byforce-slate transition-colors shadow-md hover:shadow-retro">
+            ABOUT
+          </a>
+        </div>
+
+        <div class="flex items-center gap-4">
+          <a href="cart.html" class="relative group">
+            <svg class="w-6 h-6 sm:w-7 sm:h-7 text-byforce-dark hover:text-byforce-dark transition-colors" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z" />
+            </svg>
+            <span id="cart-badge" class="absolute -top-2 -right-2 bg-byforce-orange text-white text-xs font-bold rounded-full w-5 h-5 flex items-center justify-center hidden">0</span>
+          </a>
+
+          <button class="group relative">
+            <svg class="w-6 h-6 sm:w-7 sm:h-7 text-byforce-dark hover:text-byforce-dark transition-colors" fill="currentColor" viewBox="0 0 24 24">
+              <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2" fill="none"/>
+              <text x="12" y="16" font-size="14" text-anchor="middle" fill="currentColor" font-weight="bold">?</text>
+            </svg>
+            <div class="absolute right-0 mt-2 w-48 bg-byforce-dark text-white rounded-retro p-4 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all shadow-lg">
+              <p class="text-sm font-semibold">Audio Help</p>
+              <p class="text-xs mt-2">Email: info@byforce.uk</p>
+              <p class="text-xs">Phone: +44 7500 324 868</p>
+            </div>
+          </button>
+
+          <button id="menu-toggle" class="md:hidden p-2 rounded-lg bg-byforce-dark text-white hover:bg-byforce-slate transition-colors" aria-label="Toggle menu" aria-expanded="false">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <div id="mobile-menu" class="hidden md:hidden pb-4">
+        <a href="../index.html" class="block px-4 py-2 bg-byforce-dark text-white rounded-retro font-semibold mb-2 hover:bg-byforce-slate transition-colors">
+          HOME
+        </a>
+        <a href="shop.html" class="block px-4 py-2 bg-byforce-dark text-white rounded-retro font-semibold mb-2 hover:bg-byforce-slate transition-colors">
+          SHOP
+        </a>
+        <a href="games.html" class="block px-4 py-2 bg-byforce-dark text-white rounded-retro font-semibold mb-2 hover:bg-byforce-slate transition-colors">
+          GAMES
+        </a>
+        <a href="about.html" class="block px-4 py-2 bg-byforce-dark text-white rounded-retro font-semibold hover:bg-byforce-slate transition-colors">
+          ABOUT
+        </a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="min-h-screen">
+    <!-- Page Header -->
+    <section class="py-8 sm:py-12 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+      <h1 class="text-byforce-dark font-retro text-2xl sm:text-3xl md:text-4xl mb-4 tracking-widest">
+        DEALS THAT WORK
+      </h1>
+      <p class="text-byforce-dark text-base sm:text-lg mb-8">
+        Single pairs, multipacks, kids editions. All sizes stocked, authentic, and shipped directly from retailers sellers. Just order.
+      </p>
+    </section>
+
+    <!-- All-Whites Section -->
+    <section class="py-8 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+      <h2 class="text-byforce-dark font-retro text-xl sm:text-2xl mb-8 tracking-widest">
+        ALL-WHITES
+      </h2>
+      
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Product 1: 12 Pairs -->
+        <div class="product-card bg-white rounded-retro overflow-hidden shadow-lg border-2 border-byforce-cream">
+          <div class="bg-byforce-cream p-6 sm:p-8 h-48 sm:h-56 flex items-center justify-center">
+            <div class="text-center">
+              <div class="text-6xl sm:text-7xl font-bold text-byforce-teal-dark mb-2">12</div>
+              <p class="text-byforce-teal-dark font-semibold">PAIRS</p>
+            </div>
+          </div>
+          <div class="p-4 sm:p-6">
+            <h3 class="text-byforce-teal-dark font-bold text-base sm:text-lg mb-2">Classic All-White Bundle</h3>
+            <p class="text-byforce-dark text-sm mb-2">Assorted sizes, premium stock</p>
+            <p class="text-byforce-orange font-bold text-lg mb-4">£79.99</p>
+            <button class="w-full px-4 py-3 bg-byforce-dark text-white font-bold rounded-retro hover:bg-byforce-slate transition-colors shadow-md" data-add-to-cart data-product-id="all-white-12" data-product-name="All-White Bundle (12 pairs)" data-product-price="79.99">
+              ADD TO CART
+            </button>
+          </div>
+        </div>
+
+        <!-- Product 2: 7 Pairs -->
+        <div class="product-card bg-white rounded-retro overflow-hidden shadow-lg border-2 border-byforce-cream">
+          <div class="bg-byforce-cream p-6 sm:p-8 h-48 sm:h-56 flex items-center justify-center">
+            <div class="text-center">
+              <div class="text-6xl sm:text-7xl font-bold text-byforce-teal-dark mb-2">7</div>
+              <p class="text-byforce-teal-dark font-semibold">PAIRS</p>
+            </div>
+          </div>
+          <div class="p-4 sm:p-6">
+            <h3 class="text-byforce-teal-dark font-bold text-base sm:text-lg mb-2">Standard All-White</h3>
+            <p class="text-byforce-dark text-sm mb-2">Mixed assortment</p>
+            <p class="text-byforce-orange font-bold text-lg mb-4">£49.99</p>
+            <button class="w-full px-4 py-3 bg-byforce-dark text-white font-bold rounded-retro hover:bg-byforce-slate transition-colors shadow-md" data-add-to-cart data-product-id="all-white-7" data-product-name="All-White Standard (7 pairs)" data-product-price="49.99">
+              ADD TO CART
+            </button>
+          </div>
+        </div>
+
+        <!-- Product 3: Single Pair -->
+        <div class="product-card bg-white rounded-retro overflow-hidden shadow-lg border-2 border-byforce-cream">
+          <div class="bg-byforce-cream p-6 sm:p-8 h-48 sm:h-56 flex items-center justify-center">
+            <div class="text-center">
+              <div class="text-6xl sm:text-7xl font-bold text-byforce-teal-dark mb-2">1</div>
+              <p class="text-byforce-teal-dark font-semibold">PAIR</p>
+            </div>
+          </div>
+          <div class="p-4 sm:p-6">
+            <h3 class="text-byforce-teal-dark font-bold text-base sm:text-lg mb-2">Single White AF1</h3>
+            <p class="text-byforce-dark text-sm mb-2">Choose your size</p>
+            <p class="text-byforce-orange font-bold text-lg mb-4">£14.99</p>
+            <button class="w-full px-4 py-3 bg-byforce-dark text-white font-bold rounded-retro hover:bg-byforce-slate transition-colors shadow-md" data-add-to-cart data-product-id="all-white-1" data-product-name="Single White AF1" data-product-price="14.99">
+              ADD TO CART
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- All-Blacks Section -->
+    <section class="py-8 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+      <h2 class="text-byforce-dark font-retro text-xl sm:text-2xl mb-8 tracking-widest">
+        ALL-BLACKS
+      </h2>
+      
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Product 1: 3 Pairs -->
+        <div class="product-card bg-white rounded-retro overflow-hidden shadow-lg border-2 border-byforce-cream">
+          <div class="bg-byforce-cream p-6 sm:p-8 h-48 sm:h-56 flex items-center justify-center relative overflow-hidden">
+            <div class="absolute inset-0 bg-gradient-to-b from-white to-gray-800"></div>
+            <div class="relative text-center z-10">
+              <div class="text-6xl sm:text-7xl font-bold text-byforce-teal-dark mb-2">3</div>
+              <p class="text-byforce-teal-dark font-semibold">PAIRS</p>
+            </div>
+          </div>
+          <div class="p-4 sm:p-6">
+            <h3 class="text-byforce-teal-dark font-bold text-base sm:text-lg mb-2">Black Classics</h3>
+            <p class="text-byforce-dark text-sm mb-2">Ultimate staple collection</p>
+            <p class="text-byforce-orange font-bold text-lg mb-4">£39.99</p>
+            <button class="w-full px-4 py-3 bg-byforce-dark text-white font-bold rounded-retro hover:bg-byforce-slate transition-colors shadow-md" data-add-to-cart data-product-id="all-black-3" data-product-name="Black Classics (3 pairs)" data-product-price="39.99">
+              ADD TO CART
+            </button>
+          </div>
+        </div>
+
+        <!-- Product 2: 1 Pair -->
+        <div class="product-card bg-white rounded-retro overflow-hidden shadow-lg border-2 border-byforce-cream">
+          <div class="bg-byforce-cream p-6 sm:p-8 h-48 sm:h-56 flex items-center justify-center relative overflow-hidden">
+            <div class="absolute inset-0 bg-gradient-to-b from-white to-gray-900"></div>
+            <div class="relative text-center z-10">
+              <div class="text-6xl sm:text-7xl font-bold text-byforce-teal-dark mb-2">1</div>
+              <p class="text-byforce-teal-dark font-semibold">PAIR</p>
+            </div>
+          </div>
+          <div class="p-4 sm:p-6">
+            <h3 class="text-byforce-teal-dark font-bold text-base sm:text-lg mb-2">Single Black AF1</h3>
+            <p class="text-byforce-dark text-sm mb-2">Versatile essential</p>
+            <p class="text-byforce-orange font-bold text-lg mb-4">£13.99</p>
+            <button class="w-full px-4 py-3 bg-byforce-dark text-white font-bold rounded-retro hover:bg-byforce-slate transition-colors shadow-md" data-add-to-cart data-product-id="all-black-1" data-product-name="Single Black AF1" data-product-price="13.99">
+              ADD TO CART
+            </button>
+          </div>
+        </div>
+
+        <!-- Product 3: Kids Edition -->
+        <div class="product-card bg-white rounded-retro overflow-hidden shadow-lg border-2 border-byforce-cream">
+          <div class="bg-byforce-cream p-6 sm:p-8 h-48 sm:h-56 flex items-center justify-center">
+            <div class="text-center">
+              <svg class="w-24 h-24 sm:w-28 sm:h-28 text-byforce-pink mx-auto" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/>
+              </svg>
+              <p class="text-byforce-teal-dark font-semibold mt-2">KIDS</p>
+            </div>
+          </div>
+          <div class="p-4 sm:p-6">
+            <h3 class="text-byforce-teal-dark font-bold text-base sm:text-lg mb-2">Kids Black Sneakers</h3>
+            <p class="text-byforce-dark text-sm mb-2">Comfortable fit for kids</p>
+            <p class="text-byforce-orange font-bold text-lg mb-4">£24.99</p>
+            <button class="w-full px-4 py-3 bg-byforce-dark text-white font-bold rounded-retro hover:bg-byforce-slate transition-colors shadow-md" data-add-to-cart data-product-id="kids-black" data-product-name="Kids Black Sneakers" data-product-price="24.99">
+              ADD TO CART
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Limited Stock Banner -->
+    <section class="py-8 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+      <div class="bg-byforce-orange rounded-retro p-6 sm:p-8 text-center shadow-lg">
+        <h2 class="text-white font-retro text-lg sm:text-xl mb-4 tracking-widest">
+          LIMITED STOCK AVAILABLE
+        </h2>
+        <p class="text-white text-base sm:text-lg mb-6">
+          Don't miss out on these incredible prices! Sizes are going fast.
+        </p>
+        <a href="../pages/cart.html" class="inline-block px-8 py-3 bg-byforce-dark text-white font-bold rounded-retro hover:bg-byforce-slate transition-all shadow-retro">
+          VIEW CART
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-gradient-to-t from-byforce-teal-dark to-byforce-teal mt-16">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+      <div class="grid md:grid-cols-3 gap-8 mb-8">
+        <div>
+          <h3 class="font-retro text-white text-base tracking-wider mb-4">BYFORCE</h3>
+          <p class="text-byforce-cream text-sm">Premium retro sneakers with gaming vibes.</p>
+        </div>
+        <div>
+          <h4 class="font-semibold text-white mb-4">Quick Links</h4>
+          <ul class="space-y-2 text-sm">
+            <li><a href="shop.html" class="text-byforce-cream hover:text-white transition-colors">Shop All</a></li>
+            <li><a href="about.html" class="text-byforce-cream hover:text-white transition-colors">About Us</a></li>
+            <li><a href="#" class="text-byforce-cream hover:text-white transition-colors">Privacy Policy</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="font-semibold text-white mb-4">Contact</h4>
+          <p class="text-byforce-cream text-sm">Email: info@byforce.uk</p>
+          <p class="text-byforce-cream text-sm">Phone: +44 7500 324 868</p>
+        </div>
+      </div>
+      <div class="border-t border-byforce-teal-dark pt-8 text-center">
+        <p class="text-byforce-cream text-sm">&copy; 2025 BYFORCE UK. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- JavaScript Files -->
+  <script src="../assets/js/menu.js"></script>
+  <script src="../assets/js/carousel.js"></script>
+  <script src="../assets/js/cart.js"></script>
+</body>
+</html>

@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us - BYFORCE | Premium Retro Sneakers</title>
+  
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            byforce: {
+              'teal': '#5DCCCD',
+              'teal-dark': '#2D8A8B',
+              'teal-light': '#A8E6E6',
+              'cream': '#F5F5DC',
+              'dark': '#1A2D2D',
+              'slate': '#3D4E50',
+              'orange': '#FF9D5C',
+              'pink': '#E89FBD',
+            }
+          },
+          fontFamily: {
+            'retro': ['"Press Start 2P"', '"Courier New"', 'monospace'],
+          },
+          borderRadius: {
+            'retro': '1.5rem',
+          },
+          boxShadow: {
+            'retro': '0 8px 0 rgba(45, 138, 139, 0.3)',
+          }
+        },
+      }
+    }
+  </script>
+  
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body class="bg-byforce-teal text-byforce-dark antialiased">
+  
+  <!-- Header & Navigation -->
+  <header class="bg-gradient-to-b from-byforce-teal to-byforce-teal sticky top-0 z-40 shadow-lg">
+    <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex justify-between items-center h-20">
+        
+        <a href="../index.html" class="flex-shrink-0">
+          <h1 class="text-byforce-dark font-retro text-lg sm:text-xl md:text-2xl tracking-widest">
+            BYFORCE
+          </h1>
+        </a>
+        
+        <div class="hidden md:flex gap-2">
+          <a href="../index.html" class="px-4 py-2 bg-byforce-dark text-white rounded-retro font-semibold hover:bg-byforce-slate transition-colors shadow-md hover:shadow-retro">
+            HOME
+          </a>
+          <a href="shop.html" class="px-4 py-2 bg-byforce-dark text-white rounded-retro font-semibold hover:bg-byforce-slate transition-colors shadow-md hover:shadow-retro">
+            SHOP
+          </a>
+          <a href="games.html" class="px-4 py-2 bg-byforce-dark text-white rounded-retro font-semibold hover:bg-byforce-slate transition-colors shadow-md hover:shadow-retro">
+            GAMES
+          </a>
+          <a href="about.html" class="px-4 py-2 bg-byforce-dark text-white rounded-retro font-semibold hover:bg-byforce-slate transition-colors shadow-md hover:shadow-retro">
+            ABOUT
+          </a>
+        </div>
+
+        <div class="flex items-center gap-4">
+          <a href="cart.html" class="relative group">
+            <svg class="w-6 h-6 sm:w-7 sm:h-7 text-byforce-dark hover:text-byforce-dark transition-colors" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z" />
+            </svg>
+            <span id="cart-badge" class="absolute -top-2 -right-2 bg-byforce-orange text-white text-xs font-bold rounded-full w-5 h-5 flex items-center justify-center hidden">0</span>
+          </a>
+
+          <button class="group relative">
+            <svg class="w-6 h-6 sm:w-7 sm:h-7 text-byforce-dark hover:text-byforce-dark transition-colors" fill="currentColor" viewBox="0 0 24 24">
+              <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2" fill="none"/>
+              <text x="12" y="16" font-size="14" text-anchor="middle" fill="currentColor" font-weight="bold">?</text>
+            </svg>
+            <div class="absolute right-0 mt-2 w-48 bg-byforce-dark text-white rounded-retro p-4 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all shadow-lg">
+              <p class="text-sm font-semibold">Audio Help</p>
+              <p class="text-xs mt-2">Email: info@byforce.uk</p>
+              <p class="text-xs">Phone: +44 7500 324 868</p>
+            </div>
+          </button>
+
+          <button id="menu-toggle" class="md:hidden p-2 rounded-lg bg-byforce-dark text-white hover:bg-byforce-slate transition-colors" aria-label="Toggle menu" aria-expanded="false">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <div id="mobile-menu" class="hidden md:hidden pb-4">
+        <a href="../index.html" class="block px-4 py-2 bg-byforce-dark text-white rounded-retro font-semibold mb-2 hover:bg-byforce-slate transition-colors">
+          HOME
+        </a>
+        <a href="shop.html" class="block px-4 py-2 bg-byforce-dark text-white rounded-retro font-semibold mb-2 hover:bg-byforce-slate transition-colors">
+          SHOP
+        </a>
+        <a href="games.html" class="block px-4 py-2 bg-byforce-dark text-white rounded-retro font-semibold mb-2 hover:bg-byforce-slate transition-colors">
+          GAMES
+        </a>
+        <a href="about.html" class="block px-4 py-2 bg-byforce-dark text-white rounded-retro font-semibold hover:bg-byforce-slate transition-colors">
+          ABOUT
+        </a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="min-h-screen">
+    <!-- Hero Section -->
+    <section class="py-12 sm:py-16 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+      <div class="bg-white rounded-retro p-8 sm:p-12 shadow-lg border-4 border-byforce-teal-light">
+        <h1 class="text-byforce-dark font-retro text-2xl sm:text-3xl md:text-4xl mb-6 tracking-widest">
+          ABOUT BYFORCE
+        </h1>
+        <p class="text-byforce-dark text-base sm:text-lg leading-relaxed mb-6">
+          We're passionate about delivering authentic premium sneakers with retro gaming vibes at unbeatable prices. Born from the gaming community, we believe quality footwear should be accessible to everyone.
+        </p>
+        <p class="text-byforce-dark text-base sm:text-lg leading-relaxed">
+          Our mission: reshape the value of money through quality, style, and price. We source directly from retailers to offer you the best deals without compromising on authenticity.
+        </p>
+      </div>
+    </section>
+
+    <!-- Values Section -->
+    <section class="py-12 sm:py-16 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+      <h2 class="text-byforce-dark font-retro text-2xl sm:text-3xl mb-12 tracking-widest">OUR VALUES</h2>
+      
+      <div class="grid md:grid-cols-3 gap-6">
+        <!-- Value 1 -->
+        <div class="bg-white rounded-retro p-6 sm:p-8 shadow-lg border-2 border-byforce-cream">
+          <div class="bg-byforce-teal-light rounded-full w-16 h-16 flex items-center justify-center mb-4">
+            <svg class="w-8 h-8 text-byforce-teal-dark" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+            </svg>
+          </div>
+          <h3 class="text-byforce-teal-dark font-bold text-lg mb-3">Authenticity</h3>
+          <p class="text-byforce-slate text-sm">Every sneaker is 100% genuine, sourced directly from authorized retailers.</p>
+        </div>
+
+        <!-- Value 2 -->
+        <div class="bg-white rounded-retro p-6 sm:p-8 shadow-lg border-2 border-byforce-cream">
+          <div class="bg-byforce-orange rounded-full w-16 h-16 flex items-center justify-center mb-4">
+            <svg class="w-8 h-8 text-white" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M12 2c-5.33 4.55-8 8.48-8 11.8 0 4.98 3.8 8.2 8 8.2s8-3.22 8-8.2c0-3.32-2.67-7.25-8-11.8zm0 18c-3.35 0-6-2.57-6-6.1 0-2.6 1.53-5.19 6-9.07 4.47 3.88 6 6.47 6 9.07 0 3.53-2.65 6.1-6 6.1z"/>
+            </svg>
+          </div>
+          <h3 class="text-byforce-teal-dark font-bold text-lg mb-3">Passion</h3>
+          <p class="text-byforce-slate text-sm">We live and breathe sneaker culture and gaming aesthetics.</p>
+        </div>
+
+        <!-- Value 3 -->
+        <div class="bg-white rounded-retro p-6 sm:p-8 shadow-lg border-2 border-byforce-cream">
+          <div class="bg-byforce-pink rounded-full w-16 h-16 flex items-center justify-center mb-4">
+            <svg class="w-8 h-8 text-white" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+            </svg>
+          </div>
+          <h3 class="text-byforce-teal-dark font-bold text-lg mb-3">Excellence</h3>
+          <p class="text-byforce-slate text-sm">We're committed to providing exceptional service and premium quality.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="py-12 sm:py-16 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+      <div class="bg-gradient-to-r from-byforce-teal to-byforce-teal-light rounded-retro p-8 sm:p-12 shadow-lg">
+        <div class="grid md:grid-cols-4 gap-8 text-center">
+          <div>
+            <p class="text-4xl sm:text-5xl font-bold text-byforce-dark mb-2">200+</p>
+            <p class="text-byforce-dark font-semibold">Happy Customers</p>
+          </div>
+          <div>
+            <p class="text-4xl sm:text-5xl font-bold text-byforce-dark mb-2">1000+</p>
+            <p class="text-byforce-dark font-semibold">Sneakers Sold</p>
+          </div>
+          <div>
+            <p class="text-4xl sm:text-5xl font-bold text-byforce-dark mb-2">50%</p>
+            <p class="text-byforce-dark font-semibold">Average Savings</p>
+          </div>
+          <div>
+            <p class="text-4xl sm:text-5xl font-bold text-byforce-dark mb-2">3-5</p>
+            <p class="text-byforce-dark font-semibold">Day Delivery</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="py-12 sm:py-16 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+      <div class="bg-white rounded-retro p-8 sm:p-12 shadow-lg border-4 border-byforce-teal-light">
+        <h2 class="text-byforce-dark font-retro text-2xl sm:text-3xl mb-8 tracking-widest">GET IN TOUCH</h2>
+        
+        <div class="grid md:grid-cols-2 gap-8">
+          <div>
+            <h3 class="text-byforce-teal-dark font-bold text-lg mb-4">Contact Information</h3>
+            <div class="space-y-4">
+              <div class="flex gap-4">
+                <svg class="w-6 h-6 text-byforce-teal flex-shrink-0 mt-1" fill="currentColor" viewBox="0 0 24 24">
+                  <path d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+                </svg>
+                <div>
+                  <p class="font-semibold text-byforce-dark">Email</p>
+                  <p class="text-byforce-slate">info@byforce.uk</p>
+                </div>
+              </div>
+              <div class="flex gap-4">
+                <svg class="w-6 h-6 text-byforce-teal flex-shrink-0 mt-1" fill="currentColor" viewBox="0 0 24 24">
+                  <path d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/>
+                </svg>
+                <div>
+                  <p class="font-semibold text-byforce-dark">Phone</p>
+                  <p class="text-byforce-slate">+44 7500 324 868</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <div>
+            <h3 class="text-byforce-teal-dark font-bold text-lg mb-4">Working Hours</h3>
+            <div class="space-y-2 text-byforce-dark">
+              <p><span class="font-semibold">Monday - Friday:</span> 9AM - 6PM</p>
+              <p><span class="font-semibold">Saturday:</span> 10AM - 4PM</p>
+              <p><span class="font-semibold">Sunday:</span> Closed</p>
+              <p class="text-sm text-byforce-slate mt-4">We respond to emails within 24 hours.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-gradient-to-t from-byforce-teal-dark to-byforce-teal mt-16">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+      <div class="grid md:grid-cols-3 gap-8 mb-8">
+        <div>
+          <h3 class="font-retro text-white text-base tracking-wider mb-4">BYFORCE</h3>
+          <p class="text-byforce-cream text-sm">Premium retro sneakers with gaming vibes.</p>
+        </div>
+        <div>
+          <h4 class="font-semibold text-white mb-4">Quick Links</h4>
+          <ul class="space-y-2 text-sm">
+            <li><a href="shop.html" class="text-byforce-cream hover:text-white transition-colors">Shop All</a></li>
+            <li><a href="about.html" class="text-byforce-cream hover:text-white transition-colors">About Us</a></li>
+            <li><a href="#" class="text-byforce-cream hover:text-white transition-colors">Privacy Policy</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="font-semibold text-white mb-4">Contact</h4>
+          <p class="text-byforce-cream text-sm">Email: info@byforce.uk</p>
+          <p class="text-byforce-cream text-sm">Phone: +44 7500 324 868</p>
+        </div>
+      </div>
+      <div class="border-t border-byforce-teal-dark pt-8 text-center">
+        <p class="text-byforce-cream text-sm">&copy; 2025 BYFORCE UK. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- JavaScript Files -->
+  <script src="../assets/js/menu.js"></script>
+  <script src="../assets/js/carousel.js"></script>
+  <script src="../assets/js/cart.js"></script>
+</body>
+</html>
